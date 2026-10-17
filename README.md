@@ -1,3 +1,7 @@
+<!-- readme-visual-refresh:banner -->
+![Transformer_GRACE — hand-drawn project banner](assets/readme/banner.svg)
+<!-- /readme-visual-refresh:banner -->
+
 # Transformer_GRACE
 
 ![](https://imagecollection.oss-cn-beijing.aliyuncs.com/office/20241128211830.png)
@@ -212,3 +216,6 @@ class LogSparseCausalConv1d(torch.nn.Module):
 
 ```
 
+<!-- readme-visual-refresh:artwork-source -->
+[Editable banner artwork · Excalidraw](assets/readme/banner.excalidraw)
+<!-- /readme-visual-refresh:artwork-source -->
