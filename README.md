@@ -1,5 +1,5 @@
 <!-- readme-visual-refresh:banner -->
-![Transformer_GRACE — hand-drawn project banner](assets/readme/banner.svg)
+![Transformer_GRACE — line-art banner: twin GRACE satellites orbit the Earth, and the 11-month gap in the water-storage record is filled by Transformer attention arcs](assets/readme/banner.svg)
 <!-- /readme-visual-refresh:banner -->
 
 # Transformer_GRACE
@@ -217,5 +217,5 @@ class LogSparseCausalConv1d(torch.nn.Module):
 ```
 
 <!-- readme-visual-refresh:artwork-source -->
-[Editable banner artwork · Excalidraw](assets/readme/banner.excalidraw)
+[Banner artwork source · generator script](assets/readme/banner.py)
 <!-- /readme-visual-refresh:artwork-source -->
